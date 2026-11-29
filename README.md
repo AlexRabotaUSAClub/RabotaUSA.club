@@ -40,5 +40,10 @@ Official open-data overview of US salary benchmarks across **16 core professions
 - **Instagram:** https://www.instagram.com/rabotausaclub/
 - **Facebook Community:** https://www.facebook.com/groups/2355832388543872
 
+## Open Data Files (CSV & Kaggle Mirror)
+- **National Benchmarks (16 Occupations, CSV):** [`us_national_salary_benchmarks_bls_2025.csv`](./us_national_salary_benchmarks_bls_2025.csv)
+- **City Metro Benchmarks (240 Rows · 16 Jobs × 15 Cities, CSV):** [`us_city_salary_benchmarks_bls_2025.csv`](./us_city_salary_benchmarks_bls_2025.csv)
+- **Kaggle Dataset Mirror:** [US Salary Benchmarks 15 Metros (BLS OEWS) on Kaggle](https://www.kaggle.com/datasets/rabotausaclub/us-salary-benchmarks-15-metros-bls-oews)
+
 ## License
 MIT License — free to reference with attribution to [RabotaUSA.club](https://rabotausa.club/) and U.S. BLS OEWS.
